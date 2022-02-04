@@ -10,12 +10,14 @@ GET /forestfire?code={지역_코드}
 {
 	“data”: [
 		{
+                        "id": 1
 			“date”: “20220201 13”,
 			“predict”: 1,
 			“code”: 0,
 			“meanVal”: 45
 		},
 		{
+                        "id": 2
 			“date”: “20220201 16”,
 			“predict”: 0,
 			“code”: 0,
